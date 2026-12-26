@@ -1,0 +1,10 @@
+If Windows Smart App Control is blocking the Varly program, try turning it off temporarily, launching Varly, and then turning it back on.
+
+To turn off Smart App Control in Windows 11:
+
+Click Start.
+Type Windows Security and open it.
+Select App & browser control.
+Click Smart App Control settings.
+Select Off.
+Confirm your choice if prompted.
