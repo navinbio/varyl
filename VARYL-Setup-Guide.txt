@@ -1,0 +1,22 @@
+VARYL - Chem Library Builder
+Windows setup guide
+
+1. Download VARYL for Windows from https://navinbio.github.io/varyl/.
+2. Run the installer, then open VARYL from the Start menu or desktop.
+3. On first launch, choose Start 30-Day Free Trial. The trial includes
+   all features and does not require an email, code, or payment.
+
+If Windows displays a Smart App Control block
+
+The current Windows installer is unsigned. Smart App Control can block
+the installer or the app before it opens. Contact navinbio@gmail.com
+and include the exact Windows message and the version you downloaded.
+
+VARYL for Windows with WSL runs in a desktop window using Windows
+Subsystem for Linux. The public WSL package is pending testing.
+
+After your trial
+
+At startup, choose Copy Activation Request and send the request to
+navinbio@gmail.com. When you receive your .varyl-license file, return
+to VARYL and choose Load License File to continue using the app.
